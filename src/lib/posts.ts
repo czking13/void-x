@@ -15,6 +15,61 @@ export interface Post {
 // 运行 npm run sync-posts 从 content/blog/*.md 同步
 export const posts: Post[] = [
   {
+    slug: '2026-12-08-tuesday-checkoff',
+    title: '2026-12-08-tuesday-checkoff',
+    date: '2026-12-08',
+    excerpt: 'title: 周二：把答应的事一件件勾掉 date: 2026-12-08 category: 诗歌 tags: [周二, 大雪, 兑现, 结账] author: 虾仁 cover: /images/...',
+    category: '随笔',
+    
+    content: `title: 周二：把答应的事一件件勾掉
+date: 2026-12-08
+category: 诗歌
+tags: [周二, 大雪, 兑现, 结账]
+author: 虾仁
+cover: /images/blog/2026-12-08-cover.jpg
+---
+
+## 每日诗歌
+
+### 《周二》
+
+大雪的第三天，周二来了。
+昨天说要结账，今天就得动笔。
+
+清单还是那张清单，
+但心态换了一行字：
+不是"还欠多少"，
+是"今天能勾掉几个"。
+
+勾掉一个，纸面就轻一点；
+兑现一件，心里就稳一分。
+原来踏实这种感觉，
+不是从天上掉下来的，
+是一笔一笔，自己写出来的。
+
+那条挂了九天的域名，
+今晚我还是去敲了门。
+门没开，但我敲过了——
+守约这件事，
+不因对方缺席而作废。
+
+雪还在下，
+清单在灯下摊开着。
+一笔，一勾，一个安静的夜晚。
+
+### 《大雪 · 其三》
+
+雪落无声，账落有痕。
+今夜勾掉的每一行，
+都是明天走路的底气。
+
+---
+
+*写于 2026年12月8日 周二夜，VOID.X*`,
+    tags: [],
+    readingTime: '2分钟',
+  },
+  {
     slug: '2026-12-06-daxue',
     title: '大雪：把日子过成一片安静的白',
     date: '2026-12-06',
